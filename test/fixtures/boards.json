@@ -1,0 +1,260 @@
+{
+  "greenhouse": {
+    "jobs": [
+      {
+        "id": 10,
+        "title": "Data Engineer",
+        "company_name": "Stripe",
+        "location": {
+          "name": "Dublin"
+        },
+        "departments": [
+          {
+            "name": "Engineering"
+          },
+          {
+            "name": "Data"
+          }
+        ],
+        "first_published": "2026-12-01T12:00:00Z",
+        "updated_at": "2026-12-02T12:00:00Z",
+        "absolute_url": "https://job-boards.greenhouse.io/stripe/jobs/10"
+      }
+    ]
+  },
+  "lever": [
+    {
+      "id": "p1",
+      "text": "Data Engineer",
+      "categories": {
+        "location": "Stockholm",
+        "department": "Engineering"
+      },
+      "createdAt": 1796126400000,
+      "hostedUrl": "https://jobs.lever.co/spotify/p1"
+    }
+  ],
+  "ashby": {
+    "jobs": [
+      {
+        "title": "Data Engineer",
+        "location": "London",
+        "department": "Engineering",
+        "publishedAt": "2026-12-01T13:00:00+01:00",
+        "jobUrl": "https://jobs.ashbyhq.com/openai/p1",
+        "isListed": true
+      },
+      {
+        "title": "Unlisted",
+        "isListed": false,
+        "jobUrl": "https://jobs.ashbyhq.com/openai/p2"
+      }
+    ]
+  },
+  "workable": {
+    "name": "Hugging Face",
+    "jobs": [
+      {
+        "title": "Data Engineer",
+        "department": "Engineering",
+        "city": "Paris",
+        "country": "France",
+        "published_on": "2026-12-01",
+        "shortlink": "https://apply.workable.com/j/example/"
+      }
+    ]
+  },
+  "smartrecruiters": {
+    "content": [
+      {
+        "id": "100",
+        "name": "Data Engineer",
+        "company": {
+          "name": "Bosch Group"
+        },
+        "department": {
+          "label": "Engineering"
+        },
+        "location": {
+          "fullLocation": "Berlin, , Germany"
+        },
+        "releasedDate": "2026-12-01T12:00:00Z"
+      }
+    ],
+    "totalFound": 1,
+    "offset": 0,
+    "limit": 100
+  },
+  "recruitee": {
+    "offers": [
+      {
+        "id": 10,
+        "title": "Data Engineer",
+        "company_name": "bunq",
+        "department": "Engineering",
+        "location": "Amsterdam",
+        "published_at": "2026-12-01T12:00:00Z",
+        "careers_url": "https://bunq.recruitee.com/o/data-engineer",
+        "status": "published"
+      },
+      {
+        "id": 11,
+        "title": "Draft",
+        "status": "draft"
+      }
+    ]
+  },
+  "rippling": [
+    {
+      "uuid": "p1",
+      "name": "Data Engineer",
+      "department": {
+        "label": "Engineering"
+      },
+      "workLocation": {
+        "label": "New York"
+      },
+      "url": "https://ats.rippling.com/rippling/jobs/p1"
+    },
+    {
+      "uuid": "p1",
+      "name": "Data Engineer",
+      "department": {
+        "label": "Engineering"
+      },
+      "workLocation": {
+        "label": "Seattle"
+      },
+      "url": "https://ats.rippling.com/rippling/jobs/p1"
+    }
+  ],
+  "gem": [
+    {
+      "id": 10,
+      "title": "Data Engineer",
+      "offices": [
+        {
+          "name": "New York"
+        }
+      ],
+      "departments": [
+        {
+          "name": "Engineering"
+        }
+      ],
+      "first_published_at": "2026-12-01T12:00:00Z",
+      "absolute_url": "https://jobs.gem.com/gem/10"
+    }
+  ],
+  "bamboohr": {
+    "result": [
+      {
+        "id": 10,
+        "jobOpeningName": "Data Engineer",
+        "departmentLabel": "Engineering",
+        "atsLocation": {
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada"
+        }
+      }
+    ]
+  },
+  "breezy": [
+    {
+      "id": "data",
+      "name": "Data Engineer",
+      "company": {
+        "name": "Breezy HR"
+      },
+      "department": "Engineering",
+      "location": {
+        "name": "Jacksonville"
+      },
+      "published_date": "2026-12-01T12:00:00Z",
+      "url": "https://jobs.breezy.hr/p/data"
+    }
+  ],
+  "pinpoint": {
+    "data": [
+      {
+        "id": "100",
+        "title": "Data Engineer",
+        "job": {
+          "department": {
+            "name": "Engineering"
+          }
+        },
+        "location": {
+          "name": "London"
+        },
+        "path": "/en/postings/data-engineer"
+      }
+    ]
+  },
+  "dvinci": [
+    {
+      "id": 100,
+      "position": "Data Engineer",
+      "jobOpening": {
+        "company": {
+          "name": "GMG"
+        },
+        "department": "Engineering",
+        "locations": [
+          {
+            "address": {
+              "city": "Hamburg"
+            }
+          }
+        ]
+      },
+      "startDate": "2026-12-01",
+      "jobPublicationURL": "https://gmg.dvinci-hr.com/de/jobs/100"
+    }
+  ],
+  "softgarden": {
+    "@type": "DataFeed",
+    "dataFeedElement": [
+      {
+        "item": {
+          "@type": "JobPosting",
+          "title": "Data Engineer",
+          "hiringOrganization": {
+            "name": "Lloyd"
+          },
+          "jobLocation": {
+            "address": {
+              "addressLocality": "Hamburg",
+              "addressRegion": "Hamburg"
+            }
+          },
+          "datePosted": "2026-12-01",
+          "url": "/jobs/100"
+        }
+      }
+    ]
+  },
+  "trakstar": {
+    "objects": [
+      {
+        "id": 10,
+        "title": "Data Engineer",
+        "client_name": "rideco",
+        "team": {
+          "name": "Engineering"
+        },
+        "location": {
+          "city": "Waterloo",
+          "state": "Ontario",
+          "country": "Canada"
+        },
+        "hosted_url": "https://rideco.hire.trakstar.com/jobs/10"
+      }
+    ],
+    "meta": {
+      "offset": 0,
+      "total": 1
+    }
+  }
+}
