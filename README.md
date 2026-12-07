@@ -291,4 +291,6 @@ The clients project each listing to eight fields and skip entries without a titl
 
 Descriptions and salary stay in the source endpoint responses. The examples emit the metadata schema above.
 
+Using an AI assistant? [ats-jobs-mcp](https://github.com/job-data-labs/ats-jobs-mcp) wraps these endpoints as MCP tools. Looking for a specific employer? The [company hiring directory](https://job-data-labs.github.io/) shows which ATS each company uses and its public feed.
+
 Need these normalized, deduplicated and refreshed daily? [ATS Job Scraper on Apify](https://apify.com/jobdatalabs/ats-job-scraper) · free snapshot: [jobdatalabs/ats-job-postings](https://huggingface.co/datasets/jobdatalabs/ats-job-postings)
